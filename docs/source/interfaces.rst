@@ -12,3 +12,4 @@ These methods are documented below.
   pytacs/pytacs
   mphys/mphys
   caps2tacs/caps2tacs
+  interfaces/su2_tacs_coupling
